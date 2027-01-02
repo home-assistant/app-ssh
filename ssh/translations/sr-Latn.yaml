@@ -1,0 +1,17 @@
+---
+configuration:
+  authorized_keys:
+    name: Ovlašćeni ključevi
+    description: Vaši javni ključevi koje želite da prihvatite za prijavu.
+  password:
+    name: Lozinka
+    description: Podesite lozinku za prijavu. NE preporučujemo ovu varijantu.
+  apks:
+    name: Paketi
+    description: >-
+      Dodatni Alpine paketi koji se instaliraju u kontejner aplikacije.
+  server:
+    name: Server
+    description: Konfiguracija SSH servera
+network:
+  22/tcp: SSH port
